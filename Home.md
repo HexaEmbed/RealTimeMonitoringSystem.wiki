@@ -4,9 +4,8 @@
    * Pradeep
    * Balaji
 ## System Architecture
-```text
+<img width="1198" height="650" alt="image" src="https://github.com/user-attachments/assets/da4053cb-d9b9-4552-a1b1-c357f8c37c17" />
 
-```
 ## Hardware Requirements
   * Raspberry Pi 3 Model B V1.2 or Higher
   * MicroSD Memory Card Class 10 16GB or Higher with MicroSD Reader
@@ -18,4 +17,7 @@ https://www.raspberrypi.com/raspberry-pi-store/
 ```
 ## Software Requirements
   * Raspberry Pi Imager
-  * 
+  * Raspberry Pi OS
+  * Python 3
+  * InfluxDB (local or cloud)
+  * Grafana
