@@ -18,6 +18,7 @@ https://www.raspberrypi.com/raspberry-pi-store/
 ## Software Requirements
   * Raspberry Pi Imager
   * Raspberry Pi OS
+  * TailScale VPN
   * Python 3
   * InfluxDB (local or cloud)
   * Grafana
