@@ -5,7 +5,7 @@
    * Local monitoring (InfluxDB + Grafana on Raspberry Pi)
    * Cloud monitoring (InfluxDB Cloud free tier)
    * Optional dual-write (local + cloud)
-## Key Roles and Responsibilities:
+## Key Roles and Responsibilities
    * Project Manager:
    * Technical Manager:
    * Systems Architect:
@@ -21,8 +21,6 @@
   * MicroSD Memory Card Class 10 16GB or Higher with MicroSD Reader
   * Raspberry Pi 12.5W Micro USB Power Supply
   * Raspberry Pi 3 Case
-### Supplier
-[https://www.raspberrypi.com/raspberry-pi-store/](https://www.raspberrypi.com/raspberry-pi-store/)
 ## Software Requirements
   * Raspberry Pi Imager
   * Raspberry Pi OS
@@ -30,6 +28,6 @@
   * Python 3
   * InfluxDB (local or cloud)
   * Grafana
-## Links and References:
-#### Git:
-[https://github.com/HexaEmbed/RealTimeMonitoringSystem.git](https://github.com/HexaEmbed/RealTimeMonitoringSystem.git).
+## Links and References
+#### Git: [https://github.com/HexaEmbed/RealTimeMonitoringSystem.git](https://github.com/HexaEmbed/RealTimeMonitoringSystem.git).
+#### Supplier: [https://www.raspberrypi.com/raspberry-pi-store/](https://www.raspberrypi.com/raspberry-pi-store/)
