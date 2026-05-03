@@ -1,8 +1,18 @@
 # Real Time Monitoring System (RTMS)
-## Project Members:
-   * Chandra
-   * Pradeep
-   * Balaji
+## Project Overview
+   This project monitors System Parameters from a Raspberry Pi in real-time and visualizes it using Grafana dashboards via InfluxDB.
+   ### It supports:
+   * Local monitoring (InfluxDB + Grafana on Raspberry Pi)
+   * Cloud monitoring (InfluxDB Cloud free tier)
+   * Optional dual-write (local + cloud)
+## Key Roles and Responsibilities:
+   * Project Manager:
+   * Technical Manager:
+   * Systems Architect:
+   * Hardware Engineer:
+   * Firmware Engineer:
+   * Test/QA Engineer:
+   * Product Technical Auditor:
 ## System Architecture
 <img width="1198" height="650" alt="image" src="https://github.com/user-attachments/assets/da4053cb-d9b9-4552-a1b1-c357f8c37c17" />
 
@@ -22,3 +32,5 @@ https://www.raspberrypi.com/raspberry-pi-store/
   * Python 3
   * InfluxDB (local or cloud)
   * Grafana
+## Links and References:
+### Git: 
