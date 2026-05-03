@@ -22,9 +22,7 @@
   * Raspberry Pi 12.5W Micro USB Power Supply
   * Raspberry Pi 3 Case
 ### Supplier
-```bash
-https://www.raspberrypi.com/raspberry-pi-store/
-```
+[https://www.raspberrypi.com/raspberry-pi-store/](https://www.raspberrypi.com/raspberry-pi-store/)
 ## Software Requirements
   * Raspberry Pi Imager
   * Raspberry Pi OS
@@ -33,4 +31,5 @@ https://www.raspberrypi.com/raspberry-pi-store/
   * InfluxDB (local or cloud)
   * Grafana
 ## Links and References:
-### Git: 
+#### Git:
+[https://github.com/HexaEmbed/RealTimeMonitoringSystem.git](https://github.com/HexaEmbed/RealTimeMonitoringSystem.git).
