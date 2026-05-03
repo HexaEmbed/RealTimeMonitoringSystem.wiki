@@ -28,6 +28,11 @@
   * Python 3
   * InfluxDB (local or cloud)
   * Grafana
+## Product Licensing and Certification 
+   * Hardware: YTD
+   * Software: YTD
+   * Cyber-Security: YTD
+   * Data Privacy: YTD
 ## Links and References
 #### Getting Started: [https://github.com/HexaEmbed/RealTimeMonitoringSystem/blob/main/README.md](https://github.com/HexaEmbed/RealTimeMonitoringSystem/blob/main/README.md)
 #### Project Folder: [https://github.com/HexaEmbed/RealTimeMonitoringSystem.git](https://github.com/HexaEmbed/RealTimeMonitoringSystem.git).
