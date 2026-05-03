@@ -29,5 +29,6 @@
   * InfluxDB (local or cloud)
   * Grafana
 ## Links and References
-#### Git: [https://github.com/HexaEmbed/RealTimeMonitoringSystem.git](https://github.com/HexaEmbed/RealTimeMonitoringSystem.git).
+#### Project Folder: [https://github.com/HexaEmbed/RealTimeMonitoringSystem.git](https://github.com/HexaEmbed/RealTimeMonitoringSystem.git).
 #### Supplier: [https://www.raspberrypi.com/raspberry-pi-store/](https://www.raspberrypi.com/raspberry-pi-store/)
+#### Getting Started: []()
