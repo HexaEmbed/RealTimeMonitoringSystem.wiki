@@ -13,6 +13,7 @@
    * Firmware Engineer:
    * Test/QA Engineer:
    * Product Technical Auditor:
+   * Release Manager:
 ## System Architecture
 <img width="1198" height="650" alt="image" src="https://github.com/user-attachments/assets/da4053cb-d9b9-4552-a1b1-c357f8c37c17" />
 
